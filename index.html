@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Someone Who Once Meant Everything</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Music Control -->
+  <button id="music-btn" class="music-btn" aria-label="Toggle background music" title="Toggle music">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Music</span>
+  </button>
+  <audio id="bg-music" loop>
+    <source src="assets/music/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <p class="loading-line-1">Before you continue...</p>
+      <p class="loading-line-2">A story of gratitude, memories,<br/>and words left unsaid.</p>
+      <button id="enter-btn">Enter</button>
+    </div>
+    <canvas id="loading-particles"></canvas>
+  </div>
+
+  <!-- ===================== MAIN SITE ===================== -->
+  <main id="main-site" class="hidden">
+
+    <!-- 1. HERO -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-bg">
+        <img src="assets/images/photo1.jpg" alt="" class="hero-bg-img" aria-hidden="true" />
+        <div class="hero-overlay"></div>
+      </div>
+      <canvas id="hero-particles"></canvas>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-up">A letter I've been meaning to write</p>
+        <h1 class="hero-title reveal-up delay-1">To Someone Who Once<br/><em>Meant Everything</em></h1>
+        <p class="hero-subtitle reveal-up delay-2">
+          This isn't a request to return.<br/>
+          This is simply a thank you, an apology,<br/>and a piece of my heart.
+        </p>
+        <a href="#apology" class="begin-btn reveal-up delay-3">Begin the Journey</a>
+      </div>
+    </section>
+
+    <!-- 2. APOLOGY LETTER -->
+    <section id="apology" class="section letter-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">I. The Letter</div>
+        <h2 class="section-title reveal-up">An Apology<br/><em>Long Overdue</em></h2>
+        <div class="letter-paper reveal-up">
+          <div class="letter-date">Written with a full heart</div>
+          <div class="letter-salutation">My dearest,</div>
+          <div class="letter-body">
+            <p class="letter-paragraph">
+              <!-- YOUR APOLOGY TEXT HERE -->
+              I'm sorry. Two small words that carry an ocean of meaning. I'm sorry for the times I made you feel unseen, for the moments I chose silence when you needed my voice, and for all the small ways I let you down without realizing the weight of each one.
+            </p>
+            <p class="letter-paragraph">
+              <!-- THINGS YOU REGRET -->
+              I regret the arguments I let linger too long. I regret the days I was present in body but absent in heart. I regret not telling you more often how extraordinary you are — not for what you did for me, but simply for who you are.
+            </p>
+            <p class="letter-paragraph">
+              <!-- THINGS YOU WISH YOU HAD DONE BETTER -->
+              I wish I had listened more and spoken less. I wish I had chosen patience when I chose frustration. I wish I had shown my love through actions with the same fluency I felt it in my chest. I could have been better. I should have been.
+            </p>
+            <p class="letter-paragraph">
+              <!-- LESSONS YOU LEARNED -->
+              You taught me what it means to be truly cared for. And in losing that, I learned what it means to truly care. That lesson lives in me now — not as regret, but as something I carry forward with gratitude.
+            </p>
+          </div>
+          <div class="letter-closing">With all sincerity,</div>
+          <div class="letter-signature">— Me</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THANK YOU -->
+    <section id="gratitude" class="section gratitude-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">II. Gratitude</div>
+        <h2 class="section-title reveal-up">The Things I'm<br/><em>Grateful For</em></h2>
+        <div class="gratitude-grid">
+          <div class="gratitude-card reveal-up delay-1">
+            <div class="gratitude-icon">◌</div>
+            <h3>Your Time</h3>
+            <p>Thank you for every moment you gave me — freely, generously, without keeping score. Time is the most precious thing we own, and you gave me so much of yours.</p>
+          </div>
+          <div class="gratitude-card reveal-up delay-2">
+            <div class="gratitude-icon">◌</div>
+            <h3>Your Patience</h3>
+            <p>You had more patience with me than I deserved. In my worst moments, you stayed. Even when I made it difficult to stay, you chose to. That will never be forgotten.</p>
+          </div>
+          <div class="gratitude-card reveal-up delay-3">
+            <div class="gratitude-icon">◌</div>
+            <h3>The Memories</h3>
+            <p>Every shared laugh, every quiet evening, every spontaneous adventure — they live in me like photographs that don't fade. Thank you for the life we built inside those moments.</p>
+          </div>
+          <div class="gratitude-card reveal-up delay-4">
+            <div class="gratitude-icon">◌</div>
+            <h3>Who You Made Me</h3>
+            <p>You helped me grow into someone better. Your love reflected back a version of myself I was still becoming. Whatever I am today, you are part of that architecture.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIMELINE -->
+    <section id="timeline" class="section timeline-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">III. Our Story</div>
+        <h2 class="section-title reveal-up">A Timeline of<br/><em>Beautiful Moments</em></h2>
+        <div class="timeline">
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">The Beginning</span>
+                <h3>The First Meeting</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your first meeting memory --> The moment I first saw you, the world seemed to pause for just a breath. I didn't know then how much that single encounter would change the entire trajectory of my life.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">Chapter One</span>
+                <h3>The First Date</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your first date memory --> I was nervous. You were radiant. Everything felt simultaneously too slow and not long enough. I drove home replaying every second of it.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">Golden Days</span>
+                <h3>A Favorite Memory</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your favorite memory --> If I close my eyes and let myself remember, this is the memory that comes first. Warm light, soft voices, and a feeling of belonging so complete it almost hurt.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">Adventures</span>
+                <h3>A Special Trip</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your trip memory --> Somewhere, there is a photograph of us from that trip. I don't need to look at it — I carry it. The light. Your smile. The version of us that existed in that place and time.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">Laughter</span>
+                <h3>A Funny Memory</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your funny memory --> You had this laugh — the real one, the one you couldn't control — and I spent so much time trying to be the person who could bring it out of you. Those moments were pure joy.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-expanded="false">
+              <div class="timeline-header">
+                <span class="timeline-tag">The End of One Chapter</span>
+                <h3>Our Last Moment</h3>
+                <span class="timeline-toggle">+</span>
+              </div>
+              <div class="timeline-body">
+                <p><!-- Replace with your last moment memory --> I didn't know then that it was the last time. If I had, I would have held on a little longer. Said a little more. Let myself feel it completely instead of pushing it away.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PHOTO GALLERY -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">IV. Photographs</div>
+        <h2 class="section-title reveal-up">Fragments of<br/><em>Us</em></h2>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal-up delay-1" data-src="assets/images/photo1.jpg">
+            <img src="assets/images/photo1.jpg" alt="Memory 1" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-2" data-src="assets/images/photo2.jpg">
+            <img src="assets/images/photo2.jpg" alt="Memory 2" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-3" data-src="assets/images/photo3.jpg">
+            <img src="assets/images/photo3.jpg" alt="Memory 3" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-1" data-src="assets/images/photo4.jpg">
+            <img src="assets/images/photo4.jpg" alt="Memory 4" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-2" data-src="assets/images/photo5.jpg">
+            <img src="assets/images/photo5.jpg" alt="Memory 5" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+          <div class="gallery-item reveal-up delay-3" data-src="assets/images/photo6.jpg">
+            <img src="assets/images/photo6.jpg" alt="Memory 6" loading="lazy" />
+            <div class="gallery-overlay"><span>View</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- Lightbox -->
+      <div id="lightbox" class="lightbox hidden">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#8592;</button>
+        <button class="lightbox-next" aria-label="Next">&#8594;</button>
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VIDEO MEMORIES -->
+    <section id="videos" class="section video-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">V. Moving Pictures</div>
+        <h2 class="section-title reveal-up">Moments That<br/><em>Moved</em></h2>
+        <div class="video-grid">
+          <div class="video-card reveal-up delay-1" data-video="assets/videos/video1.mp4">
+            <div class="video-thumb">
+              <div class="video-placeholder"></div>
+              <div class="video-play-btn">&#9654;</div>
+            </div>
+            <p class="video-title">Memory I</p>
+          </div>
+          <div class="video-card reveal-up delay-2" data-video="assets/videos/video2.mp4">
+            <div class="video-thumb">
+              <div class="video-placeholder"></div>
+              <div class="video-play-btn">&#9654;</div>
+            </div>
+            <p class="video-title">Memory II</p>
+          </div>
+          <div class="video-card reveal-up delay-3" data-video="assets/videos/video3.mp4">
+            <div class="video-thumb">
+              <div class="video-placeholder"></div>
+              <div class="video-play-btn">&#9654;</div>
+            </div>
+            <p class="video-title">Memory III</p>
+          </div>
+        </div>
+      </div>
+      <!-- Video Modal -->
+      <div id="video-modal" class="video-modal hidden">
+        <button class="video-modal-close" aria-label="Close">&times;</button>
+        <div class="video-modal-inner">
+          <video id="modal-video" controls></video>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THINGS I NEVER SAID -->
+    <section id="unsaid" class="section unsaid-section">
+      <div class="section-inner">
+        <div class="section-label reveal-up">VI. Confessions</div>
+        <h2 class="section-title reveal-up">Things I<br/><em>Never Said</em></h2>
+        <p class="section-intro reveal-up">Click each card to reveal what lived unspoken.</p>
+        <div class="flip-grid">
+          <div class="flip-card reveal-up delay-1">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>A hidden message</p>
+              </div>
+              <div class="flip-back">
+                <p>I thought about you even on the days I pretended I didn't. You were never truly absent from my mind.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal-up delay-2">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>A confession</p>
+              </div>
+              <div class="flip-back">
+                <p>I was scared. Scared of how much I felt, and so I held back — thinking distance would protect me. It only made things worse.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal-up delay-3">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>A lesson learned</p>
+              </div>
+              <div class="flip-back">
+                <p>Love isn't something to be rationed or managed. You taught me that. I just learned it too late to use it with you.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal-up delay-4">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>A heartfelt thought</p>
+              </div>
+              <div class="flip-back">
+                <p>I hope you are happy. Not as something I say, but as something I mean with every honest part of me. You deserve a happiness that is full and real.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal-up delay-1">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>What I should have said</p>
+              </div>
+              <div class="flip-back">
+                <p>You were enough. More than enough. The problem was never you — it was me, still learning how to love properly.</p>
+              </div>
+            </div>
+          </div>
+          <div class="flip-card reveal-up delay-2">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-icon">✦</span>
+                <p>What I carry forward</p>
+              </div>
+              <div class="flip-back">
+                <p>The best parts of who I am becoming were shaped in the years we shared. You will always be part of the person I am still growing into.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FINAL MESSAGE -->
+    <section id="final-message" class="section final-section">
+      <div class="section-inner">
+        <div class="final-glow"></div>
+        <blockquote class="final-quote reveal-up">
+          "If there's one thing I hope remains,<br/>
+          it's that somewhere among these memories,<br/>
+          you remember that you were<br/>
+          <em>deeply loved.</em>"
+        </blockquote>
+        <p class="final-thanks reveal-up delay-2">Thank you for being part of my story.</p>
+      </div>
+    </section>
+
+    <!-- 9. FAREWELL -->
+    <section id="farewell" class="section farewell-section">
+      <canvas id="farewell-canvas"></canvas>
+      <div class="farewell-content">
+        <p class="farewell-line-1 reveal-up">I do not know where life will take us next.</p>
+        <p class="farewell-line-2 reveal-up delay-2">But I will always be grateful<br/>that our paths once crossed.</p>
+        <div class="farewell-heart reveal-up delay-3">♡</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
